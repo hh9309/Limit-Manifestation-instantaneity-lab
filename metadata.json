@@ -1,0 +1,6 @@
+{
+  "name": "瞬时之幻",
+  "description": "微积分极限与导数交互式可视化实验室，带您领略以直代曲、割线趋近切线、量子跃迁极限与奇异点导数之美。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
